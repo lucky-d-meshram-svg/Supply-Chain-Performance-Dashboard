@@ -1,4 +1,4 @@
-# 📊 Supply-Chain-Performance-Dashboard
+# 📊 Supply Chain Performance Dashboard
 <img width="1128" height="606" alt="Suppli chain power bi" src="https://github.com/user-attachments/assets/c18e9473-1c52-45a9-b1c3-7a78ee96edac" />
 
 
@@ -191,7 +191,7 @@ Evaluates delivery performance and shipping operations.
 
 ## ✅ Conclusion
 
-The Retail Inventory Intelligence Dashboard demonstrates the power of Power BI in transforming raw retail data into actionable business insights. Through interactive visualizations and KPI monitoring, the dashboard enables businesses to better understand sales performance, customer behavior, product trends, and logistics operations, supporting more informed strategic decisions.
+The Retail Supply Chain Performance Dashboard demonstrates the power of Power BI in transforming raw retail data into actionable business insights. Through interactive visualizations and KPI monitoring, the dashboard enables businesses to better understand sales performance, customer behavior, product trends, and logistics operations, supporting more informed strategic decisions.
 
 ---
 
@@ -201,4 +201,4 @@ The Retail Inventory Intelligence Dashboard demonstrates the power of Power BI i
 
 Data Analyst | Power BI Enthusiast
 
-📊 Interactive Retail Business Intelligence Dashboard built using Power BI and a Kaggle retail dataset.
+📊 Interactive Supply Chain Performance Dashboard built using Power BI and a Kaggle retail dataset.
